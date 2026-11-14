@@ -58,7 +58,7 @@
                             </li>
                             <!-- <li>
                                 <strong>닉네임</strong>
-                                <span>리치클럽</span>
+                                <span>YH</span>
                             </li> -->
                             <li>
                                 <strong>생성일자</strong>
